@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {
+      "id": "Zaiddkhan-Estate-Ai-23Cf739/Accomodations/Src/Index.Js",
+      "type": "Module"
+    },
+    {
+      "id": "Generate_Embeddings",
+      "type": "Module"
+    },
+    {
+      "id": "Store-Data",
+      "type": "Module"
+    }
+  ],
+  "relationships": [],
+  "metadata": {
+    "total_files_processed": 12,
+    "total_chunks": 12,
+    "repository": "zaiddkhan/estate-ai"
+  }
+}
